@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "194397780342",
+    "project_id": "celestview",
+    "storage_bucket": "celestview.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:194397780342:android:d723800914ca706d50e257",
+        "android_client_info": {
+          "package_name": "com.example.g21328042_celestviewapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5w6JhympfBxXNBqllr7KCHifKrmjN1PU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
